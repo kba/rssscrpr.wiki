@@ -16,7 +16,7 @@
 
  * Website: http://www.inetbib.de/listenarchiv/
  * MHonArcScraper
- * feedTitle: `InetBib (ohne Stellenangebote)`
+ * feedTitle: `InetBib (ohne Antworten an die Liste und ohne Stellenangebote)`
  * CachingHttpFetcher
  * HtmlParser
  * Activate Quick Filters:
