@@ -35,10 +35,10 @@
   * feedDescription: `Dokumente im Repository der HU Berlin`
 * HttpFetcher
 * HtmlParser
-* --> [result](https://rssscrpr.herokuapp.com/api.php?url=http%3A%2F%2Fedoc.hu-berlin.de%2Fbrowsing%2Fseries%2Findex.php%3Fl%5B2%5D%3DEinrichtungen%26l%5B3%5D%3D%2BInstitut%2Bf%25C3%25BCr%2BBibliotheks-%2Bund%2BInformationswissenschaft%26c%5B3%5D%5Bcorp_id%5D%3D1005140%26l%5B4%5D%3DBerliner%2BHandreichungen%2Bzur%2BBibliotheks-%2Bund%2BInformationswissenschaft%2B-%26c%5B4%5D%5Bseries_id%5D%3D29309%26_%3Da2eab3eda1ae2dfb5a515aa93f7ef9e3&action=scrape-html&scraper=XpathScraper&scraper_xpathItem=%2F%2Ftr%5B%40class%3D%22bghellgrau%22%5D&scraper_xpathTitle=.%2F%2Fa&scraper_xpathLink=.%2F%2Fa%2F%40href&scraper_xpathAuthor=.%2Ftd%5B2%5D%2Ftext()%5B1%5D&scraper_xpathDescription=.&scraper_feedTitle=Berliner+Handreichungen+zur+Bibliotheks-+und+Informationswissenschaft&scraper_feedDescription=Dokumente+im+Repository+der+HU+Berlin&fetcher=HttpFetcher&parser=HTMLParser)
+* » [result](https://rssscrpr.herokuapp.com/api.php?url=http%3A%2F%2Fedoc.hu-berlin.de%2Fbrowsing%2Fseries%2Findex.php%3Fl%5B2%5D%3DEinrichtungen%26l%5B3%5D%3D%2BInstitut%2Bf%25C3%25BCr%2BBibliotheks-%2Bund%2BInformationswissenschaft%26c%5B3%5D%5Bcorp_id%5D%3D1005140%26l%5B4%5D%3DBerliner%2BHandreichungen%2Bzur%2BBibliotheks-%2Bund%2BInformationswissenschaft%2B-%26c%5B4%5D%5Bseries_id%5D%3D29309%26_%3Da2eab3eda1ae2dfb5a515aa93f7ef9e3&action=scrape-html&scraper=XpathScraper&scraper_xpathItem=%2F%2Ftr%5B%40class%3D%22bghellgrau%22%5D&scraper_xpathTitle=.%2F%2Fa&scraper_xpathLink=.%2F%2Fa%2F%40href&scraper_xpathAuthor=.%2Ftd%5B2%5D%2Ftext()%5B1%5D&scraper_xpathDescription=.&scraper_feedTitle=Berliner+Handreichungen+zur+Bibliotheks-+und+Informationswissenschaft&scraper_feedDescription=Dokumente+im+Repository+der+HU+Berlin&fetcher=HttpFetcher&parser=HTMLParser)
 
-### Items listed as list elements
-* Website: [https://www.th-koeln.de/studium/malis-publikationen_16241.php]
+### Items listed as list elements in the content div of a website
+* Website: https://www.th-koeln.de/studium/malis-publikationen_16241.php
 * XPathScraper
   * xpathItem: `//article//div[@class="richtext"]//li`
   * xpathTitle: `.//a`
@@ -49,4 +49,4 @@
   * feedDescription: `Publikation über den MALIS-Studiengang sowie Veröffentlichungen und Vorträge, die aus studentischen Projektarbeiten und anderen Ausarbeitungen innerhalb des MALIS-Studiums hervorgegangen sind`
 * CachingHttpFetcher
 * HtmlParser
-* --> [result](https://rssscrpr.herokuapp.com/api.php?url=https%3A%2F%2Fwww.th-koeln.de%2Fstudium%2Fmalis-publikationen_16241.php&action=scrape-html&scraper=XpathScraper&scraper_xpathItem=%2F%2Farticle%2F%2Fdiv%5B%40class%3D%22richtext%22%5D%2F%2Fli&scraper_xpathTitle=.%2Fa&scraper_xpathLink=.%2Fa%2F%40href&scraper_xpathAuthor=.%2Ftext()%5B1%5D&scraper_xpathDescription=.&scraper_feedTitle=MALIS-Studiengang+TH+K%C3%B6ln%3A+Publikationen&scraper_feedDescription=Publikation+%C3%BCber+den+MALIS-Studiengang+sowie+Ver%C3%B6ffentlichungen+und+Vortr%C3%A4ge%2C+die+aus+studentischen+Projektarbeiten+und+anderen+Ausarbeitungen+innerhalb+des+MALIS-Studiums+hervorgegangen+sind&fetcher=CachingHttpFetcher&parser=HTMLParser&filter_maxResult=50)
+* » [result](https://rssscrpr.herokuapp.com/api.php?url=https%3A%2F%2Fwww.th-koeln.de%2Fstudium%2Fmalis-publikationen_16241.php&action=scrape-html&scraper=XpathScraper&scraper_xpathItem=%2F%2Farticle%2F%2Fdiv%5B%40class%3D%22richtext%22%5D%2F%2Fli&scraper_xpathTitle=.%2Fa&scraper_xpathLink=.%2Fa%2F%40href&scraper_xpathAuthor=.%2Ftext()%5B1%5D&scraper_xpathDescription=.&scraper_feedTitle=MALIS-Studiengang+TH+K%C3%B6ln%3A+Publikationen&scraper_feedDescription=Publikation+%C3%BCber+den+MALIS-Studiengang+sowie+Ver%C3%B6ffentlichungen+und+Vortr%C3%A4ge%2C+die+aus+studentischen+Projektarbeiten+und+anderen+Ausarbeitungen+innerhalb+des+MALIS-Studiums+hervorgegangen+sind&fetcher=CachingHttpFetcher&parser=HTMLParser&filter_maxResult=50)
