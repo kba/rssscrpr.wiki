@@ -5,20 +5,28 @@ An [XPath](https://en.wikipedia.org/wiki/XPath) is comparable to a file path for
 file system. The result of an XPath to a given website consists
 of several HTML elements matching the specify (path) condition.
 
-## How to
+# How to
 
 If you would like to come up with an XPath you can try to
 look at the page source of the website. Most browser let you
-also inspect an element after clicking on that.
+also inspect an element as part of the HTML strucutre, e.g.
+in Firefox the [Inspect Element](https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector/How_to/Select_an_element) option in the context menue.
 
 Moreover, the bookmarklet SelectorGadget might be handy for
 visually determine some XPath (we don't deal with CSS path):
 http://selectorgadget.com/
 
-We continue to give some details about how XPath works in general.
+# More insights about XPath
 
+## Start of an XPath
 
-## All images, bullet points, links
+A XPath can start at the root element `/` or somewhere not necessarily
+at the root element `//`. Moreover, we can define an XPath relative
+to the actual position with `./` for directly following elements
+and with `.//` for following elements not necessarily directly
+following.
+
+## All of a type
 
 You can specify an XPath containing all HTML elements of some type
 by indicating the corresponding tag name.
@@ -39,7 +47,7 @@ the website (and they don't have to come after some other
 element in the [DOM](https://de.wikipedia.org/wiki/Document_Object_Model)).
 
 
-## Hierarchical buildings of XPath
+## Hierarchies
 
 The HTML document is structured hierarchically, e.g. all normal
 text is inside the `body`, a bullet point is nested inside a list,
@@ -79,7 +87,7 @@ We can limit the elements matching an XPath by a condition, which
 will be written in square brackets `[...]`. We can condition on
 some attribute or some child elements.
 
-### The element specified by an id
+### Identifyer `id`
 
 Normally the `id` should be unique across an website and therefore
 the result of the XPath should just be a single element, e.g. XPath
@@ -89,7 +97,7 @@ for the element with `id` equals `1234`:
 //*[@id="1234"]
 ```
 
-### All elements containing a class
+### Classes
 
 It is normally a good idea to use classes to build an XPath
 because they are more robust than a complicated nested list
